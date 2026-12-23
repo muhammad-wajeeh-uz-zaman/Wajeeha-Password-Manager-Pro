@@ -1,0 +1,13 @@
+# Wajeeha Password Manager - never publish your vault
+vault.db
+*.db
+*.csv
+
+# Python / build output
+__pycache__/
+*.pyc
+build/
+dist/
+build_env/
+venv/
+*.spec
